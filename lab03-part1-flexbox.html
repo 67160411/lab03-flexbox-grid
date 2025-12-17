@@ -107,20 +107,20 @@
 
       /* Sidebar */
       .sidebar {
-        flex: 0 0 250px;
+        flex: 0 0 200px;
       }
 
       .sidebar-box {
-        background: #ecf0f1;
+        background: #f2b3f8;
         padding: 1.5rem;
-        border-radius: 8px;
-        margin-bottom: 1.5rem;
+        border-radius: 1px;
+        margin-bottom: 2.5rem;
       }
 
       .sidebar-box h3 {
-        color: #2c3e50;
+        color: #000000;
         margin-bottom: 1rem;
-        border-bottom: 2px solid #3498db;
+        border-bottom: 2px solid #38006d;
         padding-bottom: 0.5rem;
       }
 
@@ -129,11 +129,11 @@
       }
 
       .sidebar-box ul li {
-        padding: 0.5rem 0;
+        padding: 0.2rem 0;
       }
 
       .sidebar-box a {
-        color: #3498db;
+        color: #000000;
         text-decoration: none;
       }
 
@@ -155,11 +155,11 @@
       .article-card {
         flex: 1 1 calc(50% - 0.75rem);
         background: white;
-        border: 1px solid #ddd;
-        border-radius: 8px;
+        border: 1px solid #838383;
+        border-radius: 20px;
         overflow: hidden;
-        transition: transform 0.3s, box-shadow 0.3s;
-        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        transition: transform 0.5s, box-shadow 0.1s;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
       }
 
       .article-card:hover {
@@ -169,46 +169,46 @@
 
       .article-img {
         width: 100%;
-        height: 200px;
+        height: 250px;
         object-fit: cover;
-        background: #ecf0f1;
+        background: #ffffff;
       }
 
       .article-content {
         display: flex;
         flex-direction: column;
-        padding: 1.5rem;
+        padding: 2rem;
       }
 
       .article-date {
-        color: #7f8c8d;
+        color: #829091;
         font-size: 0.9rem;
-        margin-bottom: 0.5rem;
+        margin-bottom: 1rem;
       }
 
       .article-title {
-        color: #2c3e50;
+        color: #030303;
         font-size: 1.3rem;
-        margin-bottom: 0.8rem;
+        margin-bottom: 1rem;
         flex-grow: 1;
       }
 
       .article-desc {
-        color: #555;
-        font-size: 0.95rem;
+        color: #757171;
+        font-size: 0.85rem;
         margin-bottom: 1rem;
       }
 
       .read-more {
         display: inline-block;
-        color: #3498db;
+        color: #2886c5;
         text-decoration: none;
         font-weight: bold;
-        transition: color 0.3s;
+        transition: color 0.1s;
       }
 
       .read-more:hover {
-        color: #2980b9;
+        color: #111111;
       }
 
       /* Footer - Flexbox */
@@ -323,7 +323,7 @@
 
     <!-- Hero Section -->
     <section class="hero" id="home">
-      <h1>ยินดีต้อนรับสู ่ TechBlog</h1>
+      <h1>ยินดีต้อนรับสู่ TechBlog</h1>
       <p>บทความเทคโนโลยี และการเขียนโปรแกรมที่ทันสมัยและเป็นประโยชน์</p>
       <button class="hero-btn">อ่านบทความ</button>
     </section>
@@ -347,7 +347,7 @@
             <h3>🔥🔥 ยอดนิยม</h3>
             <ul>
               <li><a href="#">Flexbox คืออะไร</a></li>
-              <li><a href="#">Grid Layout เบื ้องต้น</a></li>
+              <li><a href="#">Grid Layout เบื้องต้น</a></li>
               <li><a href="#">Responsive Design</a></li>
             </ul>
           </div>
@@ -364,7 +364,7 @@
 
         <!-- Articles -->
         <main class="articles" id="articles">
-          <h2 style="margin-bottom: 1.5rem; color: #2c3e50">บทความล่าสุด</h2>
+          <h2 style="margin-bottom: 1.5rem; color: #000000">บทความล่าสุด</h2>
           <div class="articles-grid">
             <!-- Article 1 -->
             <article class="article-card">
@@ -380,8 +380,8 @@ Guide%3C/text%3E%3C/svg%3E"
                 <span class="article-date">16 ธันวาคม 2025</span>
                 <h3 class="article-title">Flexbox: คู่มือฉบับสมบูรณ์</h3>
                 <p class="article-desc">
-                  เรียนรู ้วิธีใช้ Flexbox ในการสร้างเลย์เอาต์ที่ยืดหยุ
-                  ่นและตอบสนองต่อขนาดหน้าจอ
+                  เรียนรู้วิธีใช้ Flexbox
+                  ในการสร้างเลย์เอาต์ที่ยืดหยุ่นและตอบสนองต่อขนาดหน้าจอ
                 </p>
                 <a href="#" class="read-more">อ่านต่อ →</a>
               </div>
@@ -403,8 +403,8 @@ Grid%3C/text%3E%3C/svg%3E"
                   CSS Grid: การจัดเลย์เอาต์แบบสองมิติ
                 </h3>
                 <p class="article-desc">
-                  สํารวจพลังของ CSS Grid สําหรับการสร้างเลย์เอาต์ที
-                  ่ซับซ้อนและตอบสนอง
+                  สํารวจพลังของ CSS Grid
+                  สําหรับการสร้างเลย์เอาต์ที่ซับซ้อนและตอบสนอง
                 </p>
                 <a href="#" class="read-more">อ่านต่อ →</a>
               </div>
@@ -444,7 +444,7 @@ Tips%3C/text%3E%3C/svg%3E"
               />
               <div class="article-content">
                 <span class="article-date">13 ธันวาคม 2025</span>
-                <h3 class="article-title">เทคนิค CSS ที่ต้องรู ้ในปี 2025</h3>
+                <h3 class="article-title">เทคนิค CSS ที่ต้องรู้ในปี 2025</h3>
                 <p class="article-desc">
                   รวมเทคนิค CSS ที่ทันสมัยและยอดนิยมสําหรับการพัฒนาเว็บ
                 </p>
